@@ -5,6 +5,7 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
+  base: '/TayyabaTabassum/', // GitHub Pages base path - change if your repo name is different
   server: {
     host: "::",
     port: 8080,
